@@ -14,9 +14,9 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1161.0",
+    "@aws-sdk/client-dynamodb": "^3.1179.0",
     "@aws-sdk/util-dynamodb": "^3.996.9",
     "express": "^5.3.0",
-    "redis": "^6.3.1"
+    "redis": "^6.4.0"
   }
 }
